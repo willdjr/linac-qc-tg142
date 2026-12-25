@@ -1,0 +1,21 @@
+test_id,frequency,category,description,unit,kind,non_imrt,imrt,srs,header_pattern,tg142_ref
+photon_output,daily,dosimetry,Photon output constancy,%,numeric,3,3,3,(\b\d+ ?(mv|x)\b.*output|output.*\b\d+ ?(mv|x)\b),Table I
+electron_output,daily,dosimetry,Electron output constancy,%,numeric,3,3,3,(\b\d+ ?(mev|e)\b.*output|output.*\b\d+ ?(mev|e)\b),Table I (listed as weekly)
+laser,daily,mechanical,Laser localization,mm,numeric,2,1.5,1,laser,Table I
+odi,daily,mechanical,Optical distance indicator at isocenter,mm,numeric,2,2,2,(\bodi\b|distance indicator),Table I
+collimator_size,daily,mechanical,Collimator size indicator,mm,numeric,2,2,1,(field size|collimator size|jaw size),Table I
+door_interlock,daily,safety,Door interlock,,functional,,,,door interlock,Table I
+beam_on,daily,safety,Beam-on indicator,,functional,,,,beam.?on,Table I
+av_monitors,daily,safety,Audiovisual monitors,,functional,,,,(audio|\bav\b|intercom),Table I
+photon_output,monthly,dosimetry,Photon output constancy,%,numeric,2,2,2,(\b\d+ ?(mv|x)\b.*output|output.*\b\d+ ?(mv|x)\b),Table II
+electron_output,monthly,dosimetry,Electron output constancy,%,numeric,2,2,2,(\b\d+ ?(mev|e)\b.*output|output.*\b\d+ ?(mev|e)\b),Table II
+backup_monitor,monthly,dosimetry,Backup monitor chamber constancy,%,numeric,2,2,2,(backup|monitor chamber),Table II
+photon_profile,monthly,dosimetry,Photon beam profile constancy,%,numeric,1,1,1,(profile|flatness),Table II
+light_radiation,monthly,mechanical,Light/radiation field coincidence,mm,numeric,2,2,2,(light.?rad|light field),Table II
+jaw_symmetric,monthly,mechanical,Jaw position indicators (symmetric),mm,numeric,2,2,2,\bjaw,Table II
+gantry_angle,monthly,mechanical,Gantry angle indicator,deg,numeric,1,1,1,gantry,Table II
+collimator_angle,monthly,mechanical,Collimator angle indicator,deg,numeric,1,1,1,collimator angle,Table II
+crosshair,monthly,mechanical,Cross-hair centering (walkout),mm,numeric,1,1,1,(cross.?hair|walkout),Table II
+couch_position,monthly,mechanical,Couch position indicators,mm,numeric,2,2,1,couch,Table II
+laser_guard,monthly,safety,Laser guard interlock,,functional,,,,laser guard,Table II
+localizing_lasers,monthly,mechanical,Localizing lasers,mm,numeric,2,1,1,laser,Table II
